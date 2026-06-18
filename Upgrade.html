@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Computer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .upgrade-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 16px;
+            margin: 20px 0;
+        }
+
+        .upgrade-card {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 16px;
+            background: #f9fbff;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .upgrade-card h2 {
+            margin: 0 0 8px;
+            font-size: 1.05rem;
+            color: #333;
+        }
+
+        .upgrade-card p {
+            margin: 0;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .upgrade-image {
+            display: block;
+            margin-top: 12px;
+            max-width: 140px;
+            width: 100%;
+            height: auto;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            background: #0078d7;
+            padding: 10px 15px;
+            border-radius: 5px;
+        }
+
+        .cpu-image {
+            vertical-align: middle;
+            margin-left: 8px;
+        }
+
+        .ram-image {
+            vertical-align: middle;
+            margin-left: 8px;
+        }
+
+        .storage-image {
+            vertical-align: middle;
+            margin-left: 8px;
+        }
+
+        .psu-image {
+            vertical-align: middle;
+            margin-left: 8px;
+        }
+
+        h1 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Future Upgrade Options</h1>
+
+        <div class="upgrade-grid">
+            <div class="upgrade-card">
+                <h2>CPU</h2>
+                <p>AMD Ryzen 5 7500X3D</p>
+                <img class="upgrade-image cpu-image" src="ryzen%205%207500x3d" alt="AMD Ryzen 5 7500X3D">
+            </div>
+
+            <div class="upgrade-card">
+                <h2>GPU</h2>
+                <p>RTX 5060</p>
+                <img class="upgrade-image gpu-image" src="5060" alt="RTX 5060 graphics card">
+            </div>
+
+            <div class="upgrade-card">
+                <h2>RAM</h2>
+                <p>32 GB</p>
+                <img class="upgrade-image ram-image" src="32gb" alt="32 GB RAM">
+            </div>
+
+            <div class="upgrade-card">
+                <h2>Storage</h2>
+                <p>2 TB SSD</p>
+                <img class="upgrade-image storage-image" src="2%20tb%20ssd" alt="2 TB SSD storage">
+            </div>
+
+            <div class="upgrade-card">
+                <h2>PSU</h2>
+                <p>850W Power Supply</p>
+                <img class="upgrade-image psu-image" src="power%20supply" alt="Power supply unit">
+            </div>
+        </div>
+
+        <nav>
+            <a href="Index.html">View Specifications</a>
+        </nav>
+    </div>
+</body>
+</html>
